@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+  }
+}
+
+@layer components {
+  .chat-bubble {
+    @apply px-4 py-3 rounded-2xl max-w-[80%] break-words;
+  }
+
+  .chat-bubble-user {
+    @apply bg-primary-600 text-white ml-auto;
+  }
+
+  .chat-bubble-assistant {
+    @apply bg-white text-gray-900 border border-gray-200;
+  }
+
+  .source-card {
+    @apply bg-white rounded-lg border border-gray-200 p-3 hover:border-primary-300 transition-colors;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: rgba(156, 163, 175, 0.5);
+    border-radius: 3px;
+  }
+}

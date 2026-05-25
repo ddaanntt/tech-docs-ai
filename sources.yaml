@@ -1,0 +1,25 @@
+# 文档源配置
+# 每个 source 定义一个要抓取的文档站点
+
+sources:
+  - name: mdn-javascript
+    type: mdn
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+    depth: 2
+
+  - name: mdn-css
+    type: mdn
+    url: https://developer.mozilla.org/en-US/docs/Web/CSS
+    depth: 2
+
+  - name: mdn-web-api
+    type: mdn
+    url: https://developer.mozilla.org/en-US/docs/Web/API
+    depth: 1
+
+# 抓取设置
+settings:
+  rate_limit: 1.0        # 请求间隔（秒）
+  max_concurrent: 5      # 最大并发数
+  timeout: 30            # 单个请求超时（秒）
+  max_pages_per_source: 100  # 每个源最大页面数
